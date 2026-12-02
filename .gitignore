@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Dataset files
+dataset/**/*.csv
+
+# Generated output
+result_pre/
+*.log
+
+# Model files
+models/*
+!models/.gitkeep
